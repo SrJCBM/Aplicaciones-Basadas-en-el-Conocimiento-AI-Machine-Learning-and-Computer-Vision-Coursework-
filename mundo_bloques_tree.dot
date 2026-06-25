@@ -1,0 +1,21 @@
+// Arbol de Busqueda Mundo de Bloques
+digraph {
+	S0 [label="ESTADO INICIAL
+(CBA, Libre)" color=blue shape=doublecircle]
+	G [label="META
+(ABC, Libre)" color=orange shape=doublecircle]
+	S0 -> S1 [label="Desapilar(C,B)"]
+	S1 [label="(BA, Sujeta C)"]
+	S1 -> S2 [label="Soltar(C)"]
+	S2 [label="(BA / C, Libre)"]
+	S2 -> S3 [label="Desapilar(B,A)"]
+	S3 [label="(A / C, Sujeta B)"]
+	S3 -> S4 [label="Apilar(B,C)"]
+	S4 [label="(A / BC, Libre)"]
+	S4 -> S5 [label="Recoger(A)"]
+	S5 [label="(BC, Sujeta A)"]
+	S5 -> G [label="Apilar(A,B)"]
+	S2 -> E1 [label="Recoger(C)"]
+	E1 [label="(BA, Sujeta C)
+(REPETIDO)" color=red]
+}

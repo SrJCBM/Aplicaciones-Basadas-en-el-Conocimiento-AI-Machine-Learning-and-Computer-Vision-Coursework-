@@ -1,0 +1,41 @@
+# Entornos y cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+
+# Archivos generados por notebooks, IDEs y SO
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Datasets, modelos y resultados pesados
+*.keras
+*.h5
+*.npy
+*.npz
+*.rar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+3P/Actividad 22_06/Car Brand Classification Dataset/
+3P/Actividad 22_06/training_set/
+3P/Actividad 22_06/test_set/
+3P/Actividad 22_06/resultados_carros/
+3P/Actividad 22_06/ejecuciones_logs/
+3P/Deber 22_06/V3/salidas/
+
+# Binarios compilados
+*.exe
+*.out
+*.o
+*.obj
