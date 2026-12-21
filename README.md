@@ -1,73 +1,30 @@
-# AI, Machine Learning and Computer Vision Coursework
+# Aplicaciones Basadas en el Conocimiento
 
-Academic repository with coursework and practice exercises for artificial
-intelligence, statistics, machine learning, image processing and neural
-networks.
+Prácticas de **inteligencia artificial, aprendizaje automático y visión por computadora** del sexto semestre de Ingeniería de Software en ESPE. El repositorio reúne ejercicios de búsqueda heurística, razonamiento lógico, análisis de datos y procesamiento de imágenes.
 
-## Structure
+## Prácticas destacadas
 
-```text
-.
-|-- 1P/                  # Search, heuristics and logic reasoning
-|-- 2P/                  # Statistics, regression, clustering and neural nets
-|-- 3P/                  # Image processing and deep learning
-|-- taller1.py           # Blocks world search tree generated with Graphviz
-|-- mundo_bloques_tree   # Graphviz output file
-`-- mundo_bloques_tree.dot
-```
+| Práctica | Qué puedes explorar |
+| --- | --- |
+| [Clasificación de marcas de autos](3P/Actividad%2022_06/README.md) | Compara una red convolucional entrenada desde cero con MobileNetV2 y EfficientNet. La práctica documenta **62,59 % de exactitud en el conjunto de prueba** al combinar modelos, frente a **58,99 %** del mejor modelo individual. |
+| [Búsqueda A*](1P/busAestrella.py) | Encuentra un camino en una cuadrícula con obstáculos. Incluye una visualización de la cuadrícula y de la ruta encontrada. |
+| [Clasificación y agrupamiento de Iris](2P/README.md) | Aplica [KNN](2P/Knn01.R) para clasificar especies y [K-means](2P/KmeansIris.R) para explorar cómo se agrupan las observaciones. |
+| [Procesamiento de imágenes con OpenCV](3P/Deber%2022_06/V3/README.md) | Convierte una imagen a escala de grises, añade ruido, lo reduce con un filtro de mediana y realza los bordes con el operador de Laplace. |
 
-## General Requirements
+## Tecnologías
 
-The exercises use different languages and libraries:
+**Lenguajes** · Python, R, C++ y Prolog
 
-- Python 3.10+ or Python 3.12 for newer scripts.
-- R and RStudio for `.R` files.
-- A C++ compiler for `.cpp` and `.CPP` files.
-- SWI-Prolog for `.pl` files.
-- Graphviz for `.dot` diagrams.
+**Bibliotecas y herramientas** · TensorFlow, Keras, OpenCV, NumPy, Matplotlib, SWI-Prolog y Graphviz
 
-Heavy dependencies vary by folder. Check each internal `README.md` before
-running a practice.
+## Contenido por parcial
 
-## Repository Hygiene
+- **[1P · Búsqueda y razonamiento](1P/README.md)**. A*, colonia de hormigas y una base de conocimiento con reglas en Prolog.
+- **[2P · Estadística y aprendizaje automático](2P/README.md)**. Estadística descriptiva, regresión, clasificación, agrupamiento y redes neuronales.
+- **[3P · Visión por computadora y aprendizaje profundo](3P/README.md)**. Convoluciones, filtrado de imágenes y clasificación con redes convolucionales.
 
-Virtual environments, large datasets, trained models and generated results
-should not be committed. This repository includes a `.gitignore` configured to
-exclude:
+## Cómo empezar
 
-- `.venv/`
-- `__pycache__/`
-- image datasets
-- `.keras` models
-- `.npy`, `.rar` and temporary output files
-- training result folders
+Cada parcial documenta sus dependencias. Para una primera ejecución, puedes seguir la [práctica de filtrado de imágenes](3P/Deber%2022_06/V3/README.md), que incluye una imagen de ejemplo en el repositorio. El [clasificador de marcas](3P/Actividad%2022_06/README.md) requiere preparar el conjunto de imágenes con la estructura indicada en su guía.
 
-If trained models or datasets need to be shared, use external links such as
-Google Drive, Kaggle, Hugging Face or GitHub Releases.
-
-## Quick Start
-
-Python example:
-
-```bash
-python taller1.py
-```
-
-R example:
-
-```r
-source("2P/Knn01.R")
-```
-
-C++ example:
-
-```bash
-g++ 2P/PERCEPT.CPP -o percept
-./percept
-```
-
-## Maintenance Notes
-
-The scripts keep their educational style: several of them print intermediate
-results, show plots or open image windows. A future improvement would be to
-separate reusable functions, input data and reports/notebooks.
+[Licencia MIT](LICENSE)

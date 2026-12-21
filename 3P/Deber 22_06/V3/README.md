@@ -1,14 +1,14 @@
-# V3 - Procesamiento de Imagenes
+# V3 · Procesamiento de imágenes
 
-## 1. Ejecucion correcta
+## 1. Ejecución
 
-Primero entra a la carpeta del proyecto:
+Desde la raíz del repositorio, entra en la carpeta de la práctica:
 
 ```bash
-cd "C:\Users\jcbla\Desktop\ESPE\Sexto Semestre\Aplicaciones\Deber 22_06"
+cd "3P/Deber 22_06"
 ```
 
-Instala las librerias en el mismo Python que se va a usar:
+Instala las dependencias con Python 3.12. En los ejemplos, usa `py -3.12` en Windows o `python3.12` en Linux y macOS.
 
 ```bash
 py -3.12 -m pip install -r V3/requirements.txt
@@ -17,7 +17,7 @@ py -3.12 -m pip install -r V3/requirements.txt
 Ejecuta el primer script para convertir la imagen a blanco y negro y agregar ruido:
 
 ```bash
-py -3.12 V3/01_bn_y_ruido.py imagenes/Anakin.jpg
+py -3.12 V3/01_bn_y_ruido.py imagenes/anakin.jpg
 ```
 
 Este script pregunta que tipo de ruido aplicar:
@@ -30,23 +30,23 @@ Este script pregunta que tipo de ruido aplicar:
 Genera:
 
 ```text
-V3/salidas/Anakin_bn.png
-V3/salidas/Anakin_bnr.png
-V3/salidas/Anakin_comparacion_ruido.png
+V3/salidas/anakin_bn.png
+V3/salidas/anakin_bnr.png
+V3/salidas/anakin_comparacion_ruido.png
 ```
 
 Ejecuta el segundo script usando la imagen con ruido:
 
 ```bash
-py -3.12 V3/02_sin_ruido_y_laplace.py V3/salidas/Anakin_bnr.png
+py -3.12 V3/02_sin_ruido_y_laplace.py V3/salidas/anakin_bnr.png
 ```
 
 Genera:
 
 ```text
-V3/salidas/Anakin_sin_ruido.png
-V3/salidas/Anakin_laplace.png
-V3/salidas/Anakin_comparacion.png
+V3/salidas/anakin_sin_ruido.png
+V3/salidas/anakin_laplace.png
+V3/salidas/anakin_comparacion.png
 ```
 
 Si no quieres que se abra la ventana de comparacion, agrega `--no-show` al final del comando.
